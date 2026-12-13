@@ -1,0 +1,1 @@
+Original integration code and documentation in this project are provided to the student team for modification and academic use. Third-party models and dependencies are separately licensed by their respective authors; see README.md and each upstream licence. This notice does not override any third-party licence or university intellectual-property policy.
